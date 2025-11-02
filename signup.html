@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Signup Form with Bubbles</title>
+  <link rel="stylesheet" href="signup.css">
+</head>
+<body>
+  <div id="Background">
+    
+    <div class="circle circle1"></div>
+    <div class="circle circle2"></div>
+    <div class="circle circle3"></div>
+    <div class="circle circle4"></div>
+    <div class="circle circle5"></div>
+  </div>
+    
+    <div id="formContainer">
+      <div id="videoContainer">
+        <video src="../../asset/video/flowers.mp4"  autoplay muted loop controls > </video> 
+      </div>
+      <div id="onlyFormContainer">
+          <h1 id="signUpText">Sign Up Form</h1>
+          <form>
+            <table>
+              <tr>
+                <th>
+                  <input type="text" placeholder="First Name">
+                </th>
+                <th>
+                  <input type="text"placeholder="Last Name">
+                </th>
+              </tr>
+              <tr>
+                <th colspan="2">
+                       <input type="email"placeholder="Email">
+                </th>
+              </tr>
+              <tr>
+                <th colspan="2">
+                       <input type="tel"placeholder="Phone Number">
+                </th>
+              </tr>
+              <tr>
+                <td colspan="2" id="gen">
+                       Gender
+                </td>
+              </tr>
+              <tr id="genderContainer">
+                <th colspan="2" id="gender">
+                       Male<input type="radio"placeholder="gender">
+                       Female<input type="radio"placeholder="gender">
+                       Others<input type="radio"placeholder="gender">
+                </th>
+              </tr>
+              <tr>
+                <th colspan="2">
+                      <input type="password"placeholder="New Password">
+                </th>
+              </tr>
+              <tr>
+                <th colspan="2">
+                      <input type="password"placeholder="Confirm Password">
+                </th>
+              </tr>
+              <tr>
+                <th colspan="2">
+                      <textarea placeholder="Address..."></textarea>
+                </th>
+              </tr>
+               <tr>
+                <th colspan="2">
+                      <input type="number" placeholder="Pincode">
+                </th>
+              </tr>
+              <tr>
+                <th colspan="2">
+                      <input type="text" placeholder="City">
+                </th>
+              </tr>
+              <tr>
+                <th colspan="2">
+                      <input type="submit" id="SubmitButton" value="Sign up">  
+                </th>
+              </tr>
+            </table>
+          </form>
+      </div>
+    </div>
+</body>
+</html>

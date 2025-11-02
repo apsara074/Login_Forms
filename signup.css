@@ -1,0 +1,255 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Style+Script&display=swap');
+
+* {
+  padding: 0px;
+  margin: 0px;
+  
+}
+body{
+  width: 100%;
+  height: 100vh;
+  background-image: linear-gradient(45deg,rgb(122, 28, 172),rgb(235, 211, 248));
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+ #Background{
+  width: 100%;
+  height: 100%;
+  /* background-color: red; */
+  position: relative;
+  overflow: hidden;
+
+}
+
+.circle{
+  width: 10vw;
+  height: 10vw;
+  background-color:white;
+  filter: opacity(80%);
+  position: absolute;
+  border-radius: 100%;
+  filter: blur(60px);
+
+}
+
+.circle1,.circle3,.circle5{
+  animation: cirleAnimation 15s linear 0s infinite alternate both;
+}
+.circle3{
+  animation-timing-function: ease-in;
+  animation-direction: alternate-reverse;
+}
+.circle5{
+  animation-timing-function: ease-out;
+  animation-duration: 20s;
+  animation-direction: alternate;
+  animation-delay: 3s;
+}
+.circle2,.circle4{
+   /* background-color: red; */
+   animation: circleAnimation2 25s linear 0s infinite alternate both;
+
+}
+.circle4{
+/* background-color: blue; */
+  animation: circleAnimation2 30s ease-in-out 0.3s infinite alternate-reverse both;
+}
+
+@keyframes  cirleAnimation{
+  0%{
+    transform: translate(-20vw, -30vw) scale(1);
+    filter: opacity(0);
+  }
+  1%{
+    transform: translate(-20vw, -30vw) scale(1.5);
+    filter: opacity(1);
+  }
+  20%{
+    transform: translate(100vw,60vh) scale(1.5);
+  }
+  60%{
+    transform: translate(90vw,0vh)scale(2);
+  }
+  80%{
+    transform: translate(0vw,90vh)scale(2);
+  }
+  100%{
+    transform: translate(50vw,50vh) scale(1);
+  }
+}
+
+@keyframes  circleAnimation2{
+  0%{
+    transform: translate(10vw, 20vh) scale(1);
+   
+  }
+  10%{
+    transform: translate(80vw, 70vh) scale(1.3);
+    
+  }
+  20%{
+    transform: translate(30vw,10vh) scale(0.8);
+  }
+  30%{
+    transform: translate(70vw,40vh)scale(1.5);
+  }
+  40%{
+    transform: translate(5vw,80vh)scale(0.6);
+  }
+  50%{
+    transform: translate(90vw,20vh) scale(1.2);
+  }
+  60%{
+    transform: translate(40vw,60vh) scale(2);
+  }
+  70%{
+    transform: translate(20vw,10vh) scale(1.4);
+  }
+  80%{
+    transform: translate(75vw,75vh) scale(2.7);
+  }
+  90%{
+    transform: translate(15vw,50vh) scale(1.5);
+  }
+  100%{
+     transform: translate(50vw,50vh) scale(1);
+  }
+} 
+#formContainer{
+width: 80%;
+height: 80%;
+position: absolute;
+z-index: 10;
+backdrop-filter: blur(20px) brightness(50%);
+border-radius: 10px;
+border: 2px solid white;
+overflow: hidden;
+display: flex;
+
+}
+#videoContainer{
+  width: 40%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+video{
+  width: 100%;
+}
+#onlyFormContainer{
+  width: 60%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+#signUpText {
+  font-family: "Style Script", cursive;
+  font-weight: bold;
+  font-size: 4vw;
+  color: #FFD700; 
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.3);
+  margin-bottom: 1vw;
+}
+
+
+form{
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow-x: hidden;
+  overflow-y: scroll;
+  padding-top: 20vw;
+}
+form::-webkit-scrollbar{
+  display: none;
+
+}
+table{
+  width: 100%;
+  height: 100%;
+}
+th{
+  padding: 3px;
+}
+table,th,td{
+  border-collapse: collapse;
+}
+#genderContainer{
+  width: 200px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+}
+#genderContainer{
+  display: block;
+  width: 180%;
+}
+#gen{
+  font-size: 2vw;
+  font-weight: bold;
+  color: white;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  padding-left: 10%;
+  margin: 2px 1px;
+}
+#gender{
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  color: white;
+  font-size: 2vw;
+  padding-left: 5vw;
+}
+ input {
+  margin: 8px;
+  /* margin-bottom: 5px; */
+  background-color: transparent;
+  border: none;
+  outline: none;
+  color: white;
+  width: 80%;
+  font-size: 2vw; 
+  border-bottom: 2px solid white;
+  padding: 5px;
+  border-radius: 4px;
+}
+input::placeholder,textarea::placeholder{
+  color: white;
+}
+#SubmitButton {
+  font-family: "Style Script", cursive;
+  font-weight: bold;
+  font-size: 2vw;
+  width: 60%;
+  padding: 12px;
+  letter-spacing: 3px;
+  margin-top: 15px;
+  background-color: #FFD700; 
+  color: #4B0082;           
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+#SubmitButton:hover {
+  background-color:#9112BC; 
+  color: black;
+}
+ textarea {
+  width: 80%;
+  margin: 10px 0;
+  font-size: 1.2vw; 
+  color: white;
+  background: transparent;
+  border: 2px solid white;
+  border-radius: 5px;
+  padding: 8px;
+}
